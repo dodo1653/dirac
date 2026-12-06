@@ -8,6 +8,7 @@ window.DOCS = {
     { label: 'Register', href: '/#register' },
     { label: 'Check', href: '/#check' },
     { label: 'Docs', href: '/docs', docs: true },
+    { label: 'GitHub', href: 'https://github.com/dodo1653/dirac' },
   ],
   footer: 'Dirac / Quantum-safe backup keys / Documentation',
   done: { label: 'Register your wallet', href: '/#register' },
