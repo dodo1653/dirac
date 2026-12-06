@@ -8,6 +8,8 @@ Every Solana address is an Ed25519 public key. A large enough quantum computer r
 
 Dirac makes that link today: three post-quantum keys made in your browser, their 32-byte Merkle root signed onto Solana by your wallet in one memo, with a slot timestamp anyone can verify.
 
+**Official CA:** `353eTdsUMEnnkd1hpBio7G6HhSfeWK7f3EPS3ynvDRAC` ($DIRAC, Solana)
+
 - Site: https://usedirac.vercel.app
 - Docs: https://usedirac.vercel.app/docs
 - API: https://dirac-api.trenchcounty.workers.dev

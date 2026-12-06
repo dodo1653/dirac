@@ -11,8 +11,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icon.png">
 <link rel="preload" href="/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/app.css?v=4">
-<script src="/config.js?v=3"></script>
+<link rel="stylesheet" href="/assets/app.css?v=5">
+<script src="/config.js?v=4"></script>
 </head>
 <body>
 
@@ -47,6 +47,7 @@
     <p class="lede"><b>The problem:</b> every Solana address is a public key, and Shor's algorithm, run on a large enough quantum computer, turns it into your private key. <b>The fix:</b> a post-quantum backup key, linked to your wallet before that happens. Dirac makes three in your browser and your wallet signs them onto Solana today, timestamped and checkable by anyone.</p>
     <div class="cta"><a class="b dark big" href="#register">Register my wallet</a><a class="b ghost big" href="#check">Check a wallet</a></div>
 
+    <div class="offca" id="offCaW" hidden><span class="mono">Official CA</span><code class="mono" id="offCa"></code><button type="button" id="offCopy">Copy</button></div>
     <div class="cycle">
       <span class="ring"></span>
       <span class="cl">Solana PQ registry target</span>
@@ -174,6 +175,6 @@
   <span class="fl"><a href="/docs">Docs</a><a href="https://github.com/dodo1653/dirac" target="_blank" rel="noopener">GitHub</a><a href="https://www.anza.xyz/blog/solanas-post-quantum-path-in-the-ai-era" target="_blank" rel="noopener">Anza's plan</a><a href="https://github.com/paulmillr/noble-post-quantum" target="_blank" rel="noopener">noble-post-quantum</a></span>
 </div></footer>
 
-<script src="/assets/app.js?v=4"></script>
+<script src="/assets/app.js?v=5"></script>
 </body>
 </html>

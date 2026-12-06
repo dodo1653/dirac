@@ -17,6 +17,7 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;',
 // ---------- links ----------
 if (C.ca) { $('#caPill').textContent = '$DIRAC · ' + short(C.ca); $('#caPill').href = 'https://dexscreener.com/solana/' + C.ca }
 else $('#caPill').removeAttribute('href')
+if (C.ca) { $('#offCa').textContent = C.ca; $('#offCaW').hidden = false; $('#offCopy').onclick = () => navigator.clipboard.writeText(C.ca).then(() => { $('#offCopy').textContent = 'Copied'; setTimeout(() => ($('#offCopy').textContent = 'Copy'), 1500) }) }
 if (C.x) $('#xLink').href = C.x; else $('#xLink').remove()
 
 // ---------- registry countdown (Anza target) ----------
