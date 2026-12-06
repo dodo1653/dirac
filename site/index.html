@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dirac · quantum-safe backup keys for Solana wallets</title>
+<meta name="description" content="Quantum computers can crack Solana wallets. Register a post-quantum backup key for your wallet on Solana today.">
+<meta property="og:title" content="Dirac · quantum-safe backup keys for Solana wallets">
+<meta property="og:description" content="Quantum computers can crack Solana wallets. Register a post-quantum backup key for your wallet on Solana today.">
+<meta property="og:image" content="https://usedirac.vercel.app/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.png">
+<link rel="preload" href="/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/app.css?v=4">
+<script src="/config.js?v=3"></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap navin">
+    <a class="logo" href="/"><img class="lg" src="/mark-96.png" alt=""><span>Dirac<b>.</b></span></a>
+    <nav class="tabs">
+      <a href="/#top" class="on">Overview</a><a href="/#register">Register</a><a href="/#check">Check</a><a href="/#boarded">Wallets</a><a href="/#how">How it works</a><a href="/docs">Docs</a>
+    </nav>
+    <div class="navr">
+      <span class="chip mono" title="Solana PQ key registry target"><i class="sq"></i><span id="navDays">—</span></span>
+      <a class="chip icon" id="xLink" href="#" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="14" height="14"><path fill="currentColor" d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.36 5.77L17.75 3Zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47Z"/></svg></a>
+      <a class="chip mono" id="caPill">$DIRAC · CA soon</a>
+            <button class="b blue" id="navConnect">Connect wallet</button>
+    </div>
+  </div>
+</header>
+
+<div class="tape">
+  <div class="wrap tapein">
+    <span class="tag">Registered</span>
+    <div class="tapeview"><div class="taperoll" id="tape"></div></div>
+  </div>
+</div>
+
+<main id="home">
+<div class="wrap" id="top">
+  <section class="block">
+    <div class="eyebrow mono"><span>■ solana · post-quantum backup keys</span><span>■ falcon-512 · ml-dsa-44 · slh-dsa</span></div>
+    <div class="markhero" aria-hidden="true"><img src="/hero-mark.png" alt=""></div>
+    <h1>Quantum computers can crack Solana wallets.<span>Register a backup key now.</span></h1>
+    <p class="lede"><b>The problem:</b> every Solana address is a public key, and Shor's algorithm, run on a large enough quantum computer, turns it into your private key. <b>The fix:</b> a post-quantum backup key, linked to your wallet before that happens. Dirac makes three in your browser and your wallet signs them onto Solana today, timestamped and checkable by anyone.</p>
+    <div class="cta"><a class="b dark big" href="#register">Register my wallet</a><a class="b ghost big" href="#check">Check a wallet</a></div>
+
+    <div class="cycle">
+      <span class="ring"></span>
+      <span class="cl">Solana PQ registry target</span>
+      <span class="cd mono" id="cd">—</span>
+      <div class="segs" id="segs"></div>
+      <div class="cr mono"><b>Mar 31, 2027</b><span>Anza's target date</span></div>
+    </div>
+
+    <div class="stmt">
+      <div class="sthead"><b>Registry</b><span>All wallets · checked on Solana</span><em class="mono" id="stRange">live</em></div>
+      <div class="stgrid">
+        <div class="big"><span>Wallets with a backup key</span><b class="mono" id="sWallets">0</b><small><img class="lg sm" src="/mark-96.png" alt=""> on Solana mainnet</small></div>
+        <div class="t dark"><span>Post-quantum keys registered</span><b class="mono" id="sKeys">0</b><small>3 per wallet, 3 families</small></div>
+        <div class="t"><span>Registrations</span><b class="mono" id="sRegs">0</b></div>
+        <div class="t"><span>Latest slot</span><b class="mono" id="sSlot">—</b></div>
+        <div class="t"><span>Last registration</span><b class="mono" id="sLast">—</b></div>
+        <div class="t"><span>Cost per wallet</span><b class="mono">0.000005 SOL</b></div>
+        <div class="t"><span>Funds touched</span><b class="mono">0</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cards4">
+    <div class="sc"><span>Falcon-512</span><b>Lattice</b><p>The signature Anza ran its post-quantum test network on.</p></div>
+    <div class="sc"><span>ML-DSA-44</span><b>FIPS 204</b><p>NIST's standard post-quantum signature.</p></div>
+    <div class="sc"><span>SLH-DSA-128s</span><b>FIPS 205</b><p>Hash-based. Relies only on SHA-256, the safest bet.</p></div>
+    <div class="sc"><span>Your Dirac phrase</span><b>Stays here</b><p>Made in your browser, never sent. Not your wallet's seed.</p></div>
+  </section>
+
+  <section class="sec" id="why">
+    <div class="sh"><div><h2>Why now<b>.</b></h2><p>Consensus is being handled. The official wallet fix lands in 2027. Dirac links your wallet's backup key today.</p></div></div>
+    <div class="srcs">
+      <a class="src" href="https://x.com/solana/status/2129469218186010899" target="_blank" rel="noopener"><span class="sk mono">@solana · Dec 6</span><b>Quantumglow</b><p>A proposed change to protect Solana's consensus from quantum computers. It covers validators, not your wallet.</p><em>Consensus · proposed ↗</em></a>
+      <a class="src" href="https://www.anza.xyz/blog/solanas-post-quantum-path-in-the-ai-era" target="_blank" rel="noopener"><span class="sk mono">Anza</span><b>Wallet key registry</b><p>Each wallet will name a post-quantum backup key. Target: March 31, 2027.</p><em>Wallets · 2027 ↗</em></a>
+      <a class="src" href="https://thenextweb.com/news/nsa-encryption-guidance-elliptic-curves-rsa-bitcoin" target="_blank" rel="noopener"><span class="sk mono">NSA · Dec 2</span><b>EdDSA not approved</b><p>The signature scheme behind every Solana wallet is on the NSA's not-approved list.</p><em>Advisory ↗</em></a>
+      <a class="src" href="https://github.com/fireblocks-labs/pqb" target="_blank" rel="noopener"><span class="sk mono">Fireblocks Labs</span><b>PQB for Bitcoin</b><p>Post-quantum Bitcoin transactions, working on mainnet today. Bitcoin has its answer.</p><em>Bitcoin · live ↗</em></a>
+    </div>
+  </section>
+
+  <section class="sec" id="register">
+    <div class="sh"><div><h2>Register your wallet<b>.</b></h2><p>About a minute. One memo transaction, one network fee. Dirac never asks for your wallet's seed phrase and never moves funds.</p></div></div>
+    <div class="app">
+      <div class="stepper" id="steps">
+        <div data-s="1" class="on"><i>1</i><b>Connect</b></div>
+        <div data-s="2"><i>2</i><b>Save your phrase</b></div>
+        <div data-s="3"><i>3</i><b>Make keys</b></div>
+        <div data-s="4"><i>4</i><b>Sign on Solana</b></div>
+      </div>
+      <div class="panel">
+        <div class="pv" data-p="1">
+          <h3>Connect the wallet you want to protect</h3>
+          <p class="muted">Phantom, Solflare or Backpack. It will only be asked to sign one memo.</p>
+          <button class="b dark big" id="connect">Connect wallet</button>
+          <p class="err" id="e1"></p>
+        </div>
+        <div class="pv" data-p="2" hidden>
+          <h3>Save your Dirac phrase</h3>
+          <p class="muted">These 24 words make your post-quantum keys. They are new and separate from your wallet's seed phrase. If you lose them, nobody can recover your backup keys. Click the words to show them.</p>
+          <div class="words" id="words"></div>
+          <div class="row"><button class="b line" id="copyWords">Copy</button><button class="b line" id="saveWords">Download .txt</button><button class="b ghost2" id="haveWords">I already have a phrase</button></div>
+          <div id="restore" hidden><textarea id="restoreIn" rows="3" placeholder="Paste your 24-word Dirac phrase"></textarea></div>
+          <div id="confirm"><p class="muted">To confirm you saved it, type word <b id="q1n"></b> and word <b id="q2n"></b>.</p>
+            <div class="row"><input id="q1" autocomplete="off" spellcheck="false"><input id="q2" autocomplete="off" spellcheck="false"></div></div>
+          <button class="b dark big" id="toKeys">Make my keys</button>
+          <p class="err" id="e2"></p>
+        </div>
+        <div class="pv" data-p="3" hidden>
+          <h3>Making your keys</h3>
+          <p class="muted">Each key signs a short note naming your wallet, so nobody can reuse your keys for another wallet.</p>
+          <div class="list" id="gen"></div>
+          <div class="rootbox" id="rootBox" hidden><span>Root (goes on Solana)</span><b class="mono" id="rootV"></b></div>
+          <button class="b dark big" id="toSign" hidden>Sign it on Solana</button>
+        </div>
+        <div class="pv" data-p="4" hidden>
+          <h3 id="p4h">Approve the memo in your wallet</h3>
+          <p class="muted mono small" id="memoV"></p>
+          <div class="list" id="sendLog"></div>
+          <button class="b dark big" id="send">Sign and register</button>
+          <p class="err" id="e4"></p>
+          <div id="done" hidden><p class="ok">Registered. Keep your Dirac phrase offline.</p>
+            <div class="row"><a class="b dark big" id="myPass" href="#">View my record</a><a class="b line big" id="sharePass" target="_blank" rel="noopener">Post on X</a></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="check">
+    <div class="sh"><div><h2>Check any wallet<b>.</b></h2><p>Your browser reads the memo from Solana, rebuilds the root from the keys and verifies all three post-quantum signatures. Nothing is taken on trust.</p></div></div>
+    <form class="search" id="checkForm"><input id="checkIn" placeholder="Solana wallet address" spellcheck="false" autocomplete="off"><button class="b dark big">Check</button></form>
+  </section>
+
+  <section class="sec" id="boarded">
+    <div class="sh"><div><h2>Registered wallets<b>.</b></h2><p>Newest first. Open any row to verify it yourself.</p></div></div>
+    <div class="tbl">
+      <div class="tr th"><span>#</span><span>Wallet</span><span>Root</span><span>Slot</span><span>When</span><span></span></div>
+      <div id="feed"><div class="tr none">No wallets registered yet.</div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="how">
+    <div class="sh"><div><h2>How it works<b>.</b></h2><p>What is stored, and where.</p></div></div>
+    <div class="tbl how">
+      <div class="tr"><span class="mono">On Solana</span><span>A memo <code>dirac:v1:&lt;root&gt;</code> signed by your wallet. The root is a 32-byte Merkle root of your three post-quantum public keys, the same format Anza's registry plans to use. The slot is your timestamp.</span></div>
+      <div class="tr"><span class="mono">Dirac API</span><span>Your three public keys and their signatures, so anyone can check them against the root. Your phrase rebuilds the same keys and root if the API ever goes away.</span></div>
+      <div class="tr"><span class="mono">Your browser only</span><span>The 24-word phrase and the secret keys. They are never sent anywhere.</span></div>
+      <div class="tr"><span class="mono">When Solana's registry opens</span><span>Register there as well. Your Dirac record shows the same keys were linked to your wallet earlier, while Ed25519 still held. Dirac is evidence, not the official registry.</span></div>
+    </div>
+  </section>
+</div>
+</main>
+
+<main id="wpage" hidden>
+  <div class="wrap">
+    <section class="sec wtop">
+      <a class="back mono" href="/">← Dirac</a>
+      <h2 class="mono wallet" id="wAddr"></h2>
+      <p class="muted" id="wSub">Checking…</p>
+      <div id="wClaims"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot"><div class="wrap footin">
+  <span>Dirac<b>.</b> Quantum-safe backup keys for Solana wallets.</span>
+  <span class="fl"><a href="/docs">Docs</a><a href="https://www.anza.xyz/blog/solanas-post-quantum-path-in-the-ai-era" target="_blank" rel="noopener">Anza's plan</a><a href="https://github.com/paulmillr/noble-post-quantum" target="_blank" rel="noopener">noble-post-quantum</a></span>
+</div></footer>
+
+<script src="/assets/app.js?v=4"></script>
+</body>
+</html>

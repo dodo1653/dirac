@@ -1,0 +1,5 @@
+{ "rewrites": [
+  { "source": "/w/:addr", "destination": "/index.html" },
+  { "source": "/docs", "destination": "/docs/docs.html" },
+  { "source": "/docs/:slug([a-z0-9-]+)", "destination": "/docs/docs.html" }
+] }

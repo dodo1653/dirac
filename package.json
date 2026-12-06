@@ -1,0 +1,20 @@
+{
+  "name": "dirac",
+  "version": "1.0.0",
+  "description": "Post-quantum backup keys for Solana wallets: Falcon-512, ML-DSA-44 and SLH-DSA keys linked to a wallet on chain with one memo.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --minify --format=iife --platform=browser --target=es2020 --define:global=globalThis --outfile=site/assets/app.js",
+    "test": "node test/pq.test.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.4.0",
+    "@noble/post-quantum": "^0.7.1",
+    "@scure/bip39": "^2.4.0",
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0",
+    "esbuild": "^0.28.2"
+  }
+}
